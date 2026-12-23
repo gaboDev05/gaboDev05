@@ -1,31 +1,39 @@
-# 𝗛𝗲𝗹𝗹𝗼！👋 👨🏻‍💻
+# Hi, I'm Gabo 👋
 
-<img width="35%" align="right" alt="Github" src="https://user-images.githubusercontent.com/48678280/88862734-4903af80-d201-11ea-968b-9c939d88a37c.gif" />
+**Senior Backend Engineer and Technical Lead.** I design and build Python backends where concurrency, security and data integrity matter: real-time systems, multi-tenant platforms and booking engines.
 
-I'm [Gabo](https://github.com/gaboDev05)！I'm a software engineer who is passionate about making open-source more accessible, creating technology to elevate people, and building community.
+I lead backend development across several products: I define the architecture, review the code and take services from the first commit to deployment.
 
+## What I've been building
 
-<h3> 👨🏻‍💻 About Me </h3>
+Most of my work lives in private repositories, so here is what it covers:
 
-- 🤔 &nbsp; Exploring new technologies and developing software solutions and quick hacks.
-- 🎓 &nbsp; I studied Software Engineering at the Technological University of Havana "José Antonio Echeverría".
-- 🌱 &nbsp; Currently Learning JavaScript and React js.
-- 🤝🏻 &nbsp; Open for project collaboration. 
+- **Ride-hailing platform:** driver matching with geospatial indexes, live location over gRPC streams, route monitoring and ETAs, payments and OTP login.
+- **Multi-tenant B2B platform:** tenant isolation at the database level, automated provisioning, API keys, and sign-in with passkeys and two-step verification.
+- **Car rental and hotel platforms:** roles and permissions, session management, audit history, and background jobs with a transactional outbox.
+- **Internal FastAPI framework:** the shared foundation for our backends, covering security, permissions, persistence, error handling, rate limiting and observability.
 
-<h3>🛠 Tech Stack</h3>
+## Tech stack
 
-- 💻 &nbsp; Java | Python 
-- 🛢 &nbsp; PostgreSQL | MongoDB
-- 🔧 &nbsp; Git | Postman API
+| Area | Tools |
+|---|---|
+| **Backend** | Python, FastAPI, SQLAlchemy (async), Pydantic, Alembic, gRPC |
+| **Data** | PostgreSQL, PostGIS, Redis, H3 |
+| **Messaging** | RabbitMQ, PgQueuer, transactional outbox |
+| **Infrastructure** | Docker, GitHub Actions, Linux servers, Prometheus, Grafana, Loki |
+| **Quality** | pytest, mypy (strict), Ruff, import-linter |
+| **Frontend** | TypeScript, React |
 
+## How I work
 
-### 📫🤝🏻 Connect with Me
+- Business rules that must never break are enforced in the database, not only in the code.
+- Race conditions get a test that reproduces them before they get a fix.
+- Architecture decisions are written down, including the options we rejected.
 
- - Connect with me on [LinkedIn](https://www.linkedin.com/in/gabriel-rivero-481914228/) 👨🏻‍💻
- - Shoot Me an [Email](gabrielriverodev05@gmail.com) 💌
+## Background
 
+Software Engineering at the Technological University of Havana "José Antonio Echeverría" (CUJAE).
 
+## Contact
 
-
-
- ⭐️ From [Gabo](https://github.com/gaboDev05)
+[LinkedIn](https://www.linkedin.com/in/gabriel-rivero-481914228/) · [Email](mailto:gabrielriverodev05@gmail.com)
